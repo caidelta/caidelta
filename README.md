@@ -23,7 +23,7 @@ Finance student at the University of Alberta. Interested in **quantitative risk*
 
 ### 📌 Featured Projects
 
-#### [`sector-rotation`](https://github.com/caidelta/sector-rotation) — Clustering-Based Sector Rotation Strategy
+#### [`sector-rotation`](https://github.com/caidelta/QuantTradingProject) — Clustering-Based Sector Rotation Strategy
 Active fund management strategy across 11 SPDR sector ETFs, using **K-means regime detection** (Growth / Neutral / Defensive) and **Kalman-filtered signal generation** with adaptive entry thresholds. Long/short books with inverse-vol weighting, monthly rebalancing, and dual exit logic (innovation z-score + cluster flip). Backtested 2000–2024, tested 2025–2026.
 
 ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)
