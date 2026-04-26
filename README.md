@@ -44,7 +44,7 @@ A **Golem-based R Shiny app** for analyzing energy futures (WTI, Brent, RBOB, HO
 
 ### 🎯 Currently building
 
-**`deltaSimple`** — a Python background worker that monitors a Wealthsimple options portfolio via SnapTrade, detects new/closed positions, tracks underlying price movements with configurable thresholds, and sends formatted Discord alerts to a friend group. SQLite-backed state, fully replicable from `.env`, deployed on Docker. Telegram webhooks plans to be implemented into the future but discord webhooks are the main focus at the moment.
+#### [`deltaSimple`](https://github.com/caidelta/deltaSimple) — a Python background worker that monitors a Wealthsimple options portfolio via SnapTrade, detects new/closed positions, tracks underlying price movements with configurable thresholds, and sends formatted Discord alerts to a friend group. SQLite-backed state, fully replicable from `.env`, deployed on Docker. Telegram webhooks plans to be implemented into the future but discord webhooks are the main focus at the moment.
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SnapTrade](https://img.shields.io/badge/-SnapTrade-000000?style=flat-square)
